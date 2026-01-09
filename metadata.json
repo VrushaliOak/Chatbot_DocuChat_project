@@ -1,0 +1,5 @@
+{
+  "name": "DocuChat - Knowledge Guardian",
+  "description": "A React-based RAG chatbot interface enabling users to upload documents (PDF, DOCX, TXT) and chat with them using Google Gemini's long-context capabilities, simulating a vector-database driven experience.",
+  "requestFramePermissions": []
+}
