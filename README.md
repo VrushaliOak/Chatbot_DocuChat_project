@@ -1,4 +1,5 @@
 # DocuChat – Document-Based AI Chatbot (RAG)
+## DocuChat: A RAG-powered chatbot strictly grounded in your data—if it’s not in your file, it’s not in the answer.
 DocuChat is an AI-powered chatbot that allows users to upload documents and ask questions strictly based on the uploaded content.  
 It uses **Retrieval Augmented Generation (RAG)** with **Google Gemini** to provide accurate, context-aware, and hallucination-free responses.
 
